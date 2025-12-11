@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Language, translations } from '../types';
-import brandImage from '../assets/truck-brand.png';
+import brandImage from '../assets/truck-brand-2.png';
 
 interface ShowcaseProps {
   language: Language;
